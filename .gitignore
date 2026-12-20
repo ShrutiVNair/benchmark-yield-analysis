@@ -1,0 +1,11 @@
+# keep real tracker exports out of the repo
+*.csv
+!sample/*.csv
+*.xlsx
+report.md
+
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
