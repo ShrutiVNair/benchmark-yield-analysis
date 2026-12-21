@@ -106,3 +106,7 @@ python3 yield_stats.py your_tasks.csv --band 0.05 0.70 --bar 0.50 --out report.m
 ```
 
 CSV columns: `task_id, task_type, rounds, commits, hours, status (accepted|pending|rejected), reward`. Leave `commits`, `hours` or `reward` blank when they are unknown.
+
+---
+
+By [Shruti Vinod Nair](https://github.com/ShrutiVNair) · Portfolio: [shrutivnair.vercel.app](https://shrutivnair.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shrutivnair/)
